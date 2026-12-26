@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a191b">
+<title>MechHaze • Stowarzyszenie Ziołowego Bractwa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="leaf" viewBox="0 0 48 48"><path d="M24 45V15M24 39C9 39 5 26 3 19q17 4 21 20M24 39q6-17 21-20-4 19-21 20M24 29Q13 17 24 2q11 15 0 27Z" fill="#528c65" stroke="#f8d78a" stroke-width="2"/><path d="M9 10 5 14l4 4 4-4zm30 0-4 4 4 4 4-4zM24 33l-4 5 4 5 4-5z" fill="#ffe5a1" stroke="none"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q7-1 10 2 3-3 10-2V4q-6-1-10 2v15M5 8l4 1M5 12l4 1m6-4 4-1m-4 5 4-1"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="log" viewBox="0 0 24 24"><path d="M5 18a9 9 0 1 0-1-11L2 9m0-6v6h6m4-2v6l4 2"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="blade" viewBox="0 0 24 24"><path d="M7 14 18 3l4-1-1 4-11 11M4 11l9 9m-5-4-5 5m-2-2 4 4"/></symbol>
+</defs></svg>
+<main id="game">
+<header>
+<div class="logo"><svg><use href="#leaf"/></svg><span>Mech<span>Haze</span></span></div>
+<button id="map"><small id="level"></small><b id="place"></b></button>
+<nav><button id="guide" title="Księga Bractwa" aria-label="Księga Bractwa"><svg><use href="#book"/></svg></button><button id="volume" aria-label="Dźwięk"><svg><use href="#sound"/></svg></button><button id="expand" title="Pełny ekran" aria-label="Pełny ekran"><svg><use href="#full"/></svg></button></nav>
+</header>
+<section id="field" aria-label="Pole bitwy">
+<div id="sky"></div><div id="dust"></div>
+<div id="round"><svg><use href="#sun"/></svg><span></span></div>
+<div id="units"></div>
+<button id="enemy" aria-label="Informacje o przeciwniku"></button>
+<div id="effects"></div>
+</section>
+<footer>
+<div id="roster"></div>
+<div id="turnline"><i></i><strong id="turn"></strong><i></i></div>
+<div id="actions"></div>
+<button id="message"><svg><use href="#log"/></svg><span aria-live="polite"></span></button>
+</footer>
+</main>
+<dialog id="modal" aria-labelledby="heading"><article></article></dialog>
+<script src="game.js"></script>
+</body></html>
